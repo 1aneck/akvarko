@@ -1,0 +1,54 @@
+{
+  "rybicky": [
+    {
+      "Id": 1,
+      "jmeno": "Bojovnice Pestrá",
+      "druh": "mala"
+    },
+    {
+      "Id": 2,
+      "jmeno": "Skalára Amazonská",
+      "druh": "velka"
+    },
+    {
+      "Id": 3,
+      "jmeno": "Neonka Obecná",
+      "druh": "mala"
+    },
+    {
+      "Id": 4,
+      "jmeno": "Terčovec Červený",
+      "druh": "velka"
+    },
+    {
+      "Id": 5,
+      "jmeno": "Paví Očko",
+      "druh": "mala"
+    },
+    {
+      "Id": 6,
+      "jmeno": "Krunýřovec Skvrnitý",
+      "druh": "velka"
+    },
+    {
+      "Id": 7,
+      "jmeno": "Danio Pruhované",
+      "druh": "mala"
+    },
+    {
+      "Id": 8,
+      "jmeno": "Závojnatka Čínská",
+      "druh": "velka"
+    },
+    {
+      "Id": 9,
+      "jmeno": "Razbora Klínoskvrnná",
+      "druh": "mala"
+    },
+    {
+      "Id": 10,
+      "jmeno": "Parmyčka Čtyřpruhá",
+      "druh": "mala"
+    }
+  ]
+}
